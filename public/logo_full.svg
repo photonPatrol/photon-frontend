@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "https://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 4725 2481" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:bevel;stroke-miterlimit:1.5;">
+    <g id="PHOTON" transform="matrix(1.25303,0,0,1.25303,-153.831,412.292)">
+        <g transform="matrix(1.56508,0,0,0.753247,2837.63,81.1321)">
+            <g id="N">
+                <path d="M380.456,723.479L380.456,1247.7L304.99,1247.7L304.99,306.895L380.417,306.895L380.862,306.522L482.747,831.164L482.747,310.38L558.213,310.38L558.213,1251.19L482.747,1251.19L482.747,1250.12L482.732,1250.13L380.456,723.479Z" style="fill:#e2d8e6"/>
+            </g>
+        </g>
+        <g transform="matrix(1.57114,0,0,0.753247,-174.194,80.1707)">
+            <g id="P">
+                <path d="M380.456,824.322L380.456,1247.7L304.99,1247.7L304.99,306.895L380.456,306.895L380.456,306.992L558.553,306.992L574.168,339.723L596.618,386.309L596.618,464.401L596.602,464.401L596.602,666.913L596.618,666.913L596.618,745.004L574.168,791.59L558.553,824.322L380.456,824.322ZM380.456,464.401L380.456,666.913L521.136,666.913L521.136,464.401L380.456,464.401Z" style="fill:#e2d8e6"/>
+            </g>
+        </g>
+        <g transform="matrix(1.56508,0,0,0.753247,1895.49,79.723)">
+            <g id="T">
+                <path d="M304.99,463.349L219.325,463.349L219.325,306.547L465.799,306.547L465.799,463.349L380.456,463.349L380.456,1247.7L304.99,1247.7L304.99,463.349Z" style="fill:#e2d8e6"/>
+            </g>
+        </g>
+        <g transform="matrix(0,-0.51057,1.46734,0,2315.37,954.734)">
+            <g id="O2">
+                <path d="M25.807,291.802L1106.86,291.802L1189.57,320.451L1260.89,345.371L1260.89,372.299L1260.15,372.299L1260.15,516.249L1260.89,516.249L1260.89,543.177L1260.15,543.437L1260.15,544.314L1257.64,544.314L1189.57,568.097L1106.86,596.746L25.807,596.746L-56.909,568.097L-128.23,543.177L-128.23,516.249L-127.85,516.249L-127.85,372.299L-128.23,372.299L-128.23,345.371L-56.909,320.451L25.807,291.802ZM1028.8,372.299L103.493,372.299L103.493,516.249L1028.8,516.249L1028.8,372.299Z" style="fill:#e2d8e6;"/>
+            </g>
+        </g>
+        <g id="H" transform="matrix(1,0,0,1.00152,-35.7771,18.057)">
+            <g id="H1" transform="matrix(1.57114,0,0,0.752103,750.048,61.7346)">
+                <rect x="304.99" y="306.895" width="75.466" height="940.809" style="fill:#e2d8e6;"/>
+            </g>
+            <g id="H2" transform="matrix(1.57114,0,0,0.752103,411.382,61.7413)">
+                <rect x="304.99" y="306.895" width="75.466" height="940.809" style="fill:#e2d8e6;"/>
+            </g>
+            <g transform="matrix(0.51057,0,0,1.47071,702.233,157.728)">
+                <rect x="370.394" y="291.802" width="890.498" height="80.497" style="fill:#e2d8e6;"/>
+            </g>
+        </g>
+        <g id="O" transform="matrix(1,0,0,1,-141,9.57067)">
+            <g id="Kreis" transform="matrix(0.483379,0,0,0.473119,1013.96,326.263)">
+                <ellipse cx="1869.82" cy="713.547" rx="427.6" ry="436.873" style="fill:none;stroke:#e2d8e6;stroke-width:55.46px;"/>
+            </g>
+            <g id="ObenLinks1" transform="matrix(0.60997,0,0,0.673904,725.423,-385.176)">
+                <ellipse cx="1705.62" cy="1194.26" rx="58.731" ry="56.67" style="fill:#e2d8e6;stroke:#e2d8e6;stroke-width:41.27px;"/>
+            </g>
+            <g id="ObenRechts1" transform="matrix(0.60997,0,0,0.673904,1029.26,-385.817)">
+                <ellipse cx="1705.62" cy="1194.26" rx="58.731" ry="56.67" style="fill:#e2d8e6;stroke:#e2d8e6;stroke-width:41.27px;"/>
+            </g>
+            <g id="UntenRechts1" transform="matrix(0.60997,0,0,0.673904,1029.56,104.356)">
+                <ellipse cx="1705.62" cy="1194.26" rx="58.731" ry="56.67" style="fill:#e2d8e6;stroke:#e2d8e6;stroke-width:41.27px;"/>
+            </g>
+            <g id="RechtsMitte" transform="matrix(0.60997,0,0,0.673904,1167.04,-141.38)">
+                <ellipse cx="1705.62" cy="1194.26" rx="58.731" ry="56.67" style="fill:#e2d8e6;stroke:#e2d8e6;stroke-width:41.27px;"/>
+            </g>
+            <g id="LinksMitte" transform="matrix(0.60997,0,0,0.673904,587.649,-141.38)">
+                <ellipse cx="1705.62" cy="1194.26" rx="58.731" ry="56.67" style="fill:#e2d8e6;stroke:#e2d8e6;stroke-width:41.27px;"/>
+            </g>
+            <g id="ObenMitte" transform="matrix(0.60997,0,0,0.673904,877.346,-432.673)">
+                <ellipse cx="1705.62" cy="1194.26" rx="58.731" ry="56.67" style="fill:#e2d8e6;stroke:#e2d8e6;stroke-width:41.27px;"/>
+            </g>
+            <g id="UntenMitte" transform="matrix(0.60997,0,0,0.673904,877.346,150.712)">
+                <ellipse cx="1705.62" cy="1194.26" rx="58.731" ry="56.67" style="fill:#e2d8e6;stroke:#e2d8e6;stroke-width:41.27px;"/>
+            </g>
+            <g id="UntenLinks1" transform="matrix(0.60997,0,0,0.673904,725.714,104.424)">
+                <ellipse cx="1705.62" cy="1194.26" rx="58.731" ry="56.67" style="fill:#e2d8e6;stroke:#e2d8e6;stroke-width:41.27px;"/>
+            </g>
+            <g id="UntenLinks2" transform="matrix(0.60997,0,0,0.673904,609.76,9.70682)">
+                <ellipse cx="1705.62" cy="1194.26" rx="58.731" ry="56.67" style="fill:#e2d8e6;stroke:#e2d8e6;stroke-width:41.27px;"/>
+            </g>
+            <g id="UntenLinks21" serif:id="UntenLinks2" transform="matrix(0.60997,0,0,0.673904,609.76,-291.164)">
+                <ellipse cx="1705.62" cy="1194.26" rx="58.731" ry="56.67" style="fill:#e2d8e6;stroke:#e2d8e6;stroke-width:41.27px;"/>
+            </g>
+            <g id="UntenRechts2" transform="matrix(0.60997,0,0,0.673904,1145.26,9.70682)">
+                <ellipse cx="1705.62" cy="1194.26" rx="58.731" ry="56.67" style="fill:#e2d8e6;stroke:#e2d8e6;stroke-width:41.27px;"/>
+            </g>
+            <g id="UntenRechts21" serif:id="UntenRechts2" transform="matrix(0.60997,0,0,0.673904,1145.26,-291.164)">
+                <ellipse cx="1705.62" cy="1194.26" rx="58.731" ry="56.67" style="fill:#e2d8e6;stroke:#e2d8e6;stroke-width:41.27px;"/>
+            </g>
+        </g>
+    </g>
+    <g transform="matrix(1.33112,0,0,1.33112,37.6653,139.851)">
+        <g transform="matrix(200,0,0,200,2095.59,1352.3)">
+        </g>
+        <text x="1385.82px" y="1352.3px" style="font-family:'Bahnschrift', sans-serif;font-size:200px;fill:#e2d8e6;">P<tspan x="1501.54px 1627.13px 1727.33px 1853.79px 1980.94px " y="1352.3px 1352.3px 1352.3px 1352.3px 1352.3px ">ATROL</tspan></text>
+    </g>
+</svg>

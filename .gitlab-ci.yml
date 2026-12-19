@@ -1,0 +1,91 @@
+# You can copy and paste this template into a new `.gitlab-ci.yml` file.
+# You should not add this template to an existing `.gitlab-ci.yml` file by using the `include:` keyword.
+# To contribute improvements to CI/CD templates, please follow the Development guide at:
+# https://docs.gitlab.com/ee/development/cicd/templates.html
+# This specific template is located at:
+# https://gitlab.com/gitlab-org/gitlab/-/blob/master/lib/gitlab/ci/templates/Gradle.gitlab-ci.yml
+
+# This is the Gradle build system for JVM applications
+# https://gradle.org/
+# https://github.com/gradle/gradle
+
+include:
+  - template: Jobs/SAST.gitlab-ci.yml
+  - template: Jobs/Dependency-Scanning.gitlab-ci.yml
+  - template: Jobs/Secret-Detection.gitlab-ci.yml
+
+image: node:16
+
+cache:
+  paths:
+    - node_modules/
+    - .yarn
+
+stages:
+  - build
+  - test
+  - package
+  - release
+
+build:
+  stage: build
+  script:
+    - npm install
+    - npm run build
+
+test:
+  stage: test
+  script:
+    - npm install
+    - npm run test
+  artifacts:
+    paths:
+      - test-results/junit.xml
+    reports:
+      junit: test-results/junit.xml
+
+package:
+  stage: package
+  image: node:18
+  script:
+    - "npm install"
+    - "npm run build"
+  artifacts:
+    paths:
+      - dist
+#    expire_in: 2 days
+  only:
+    refs:
+      - master
+
+
+docker-release-latest:
+  stage: release
+  allow_failure: true
+  image:
+    name: gcr.io/kaniko-project/executor:v1.14.0-debug
+    entrypoint: [ "" ]
+  script:
+    - /kaniko/executor
+      --context "${CI_PROJECT_DIR}"
+      --dockerfile "Dockerfile"
+      --destination "${CI_REGISTRY}/${CI_REGISTRY_IMAGE}:latest"
+  only:
+    refs:
+      - master
+
+docker-release-tag:
+  stage: release
+  allow_failure: true
+  image:
+    name: gcr.io/kaniko-project/executor:v1.14.0-debug
+    entrypoint: [ "" ]
+  script:
+    - /kaniko/executor
+      --context "${CI_PROJECT_DIR}"
+      --dockerfile "Dockerfile"
+      --destination "${CI_REGISTRY}/${CI_REGISTRY_IMAGE}:${CI_COMMIT_TAG}"
+  only:
+    refs:
+      - master
+      - development
